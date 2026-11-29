@@ -9,7 +9,7 @@
       ᥲsᥱ᥊ᥙᥲᥣ &nbsp; 蝠 &nbsp;
       <a href="YOUR_ATABOOK_URL">atabook</a>
       <br><br>
-      <a href="YOUR_STRAWPAGE_URL">strawpage</a>
+      <a href="https://rentry.co/ypkodiiu">rentry</a>
     </td>
   </tr>
 </table>
