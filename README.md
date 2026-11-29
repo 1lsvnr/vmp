@@ -4,9 +4,9 @@
       <img src="YOUR_IMAGE_URL" width="180">
     </td>
     <td align="center" width="50%">
-      <h3> ᥲrᥱ᥉</h3>
+      <h3> 𓏼 ᥲrᥱ᥉</h3>
       <br>
-      enfj &nbsp; ♥ &nbsp;
+      ᥲsᥱ᥊ᥙᥲᥣ &nbsp; 蝠 &nbsp;
       <a href="YOUR_ATABOOK_URL">atabook</a>
       <br><br>
       <a href="YOUR_STRAWPAGE_URL">strawpage</a>
