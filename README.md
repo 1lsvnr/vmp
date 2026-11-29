@@ -4,7 +4,7 @@
       <img src="YOUR_IMAGE_URL" width="180">
     </td>
     <td align="center" width="50%">
-      <h3> ares or li</h3>
+      <h3> ᥲrᥱ᥉</h3>
       <br>
       enfj &nbsp; ♥ &nbsp;
       <a href="YOUR_ATABOOK_URL">atabook</a>
